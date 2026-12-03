@@ -1,0 +1,3 @@
+PHP fixture views: 17 passed
+Browser view smoke: 17 passed; FAQ and theme toggle passed
+JS syntax: passed

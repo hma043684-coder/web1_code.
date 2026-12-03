@@ -1,0 +1,1 @@
+<section class="panel error-page"><span class="eyebrow">NHÂN VIỆT</span><h1><?=e($title)?></h1><p><?=e($message)?></p><a class="btn primary" href="<?=e(url(user()?'dashboard':'login'))?>">Quay lại</a></section>

@@ -1,0 +1,77 @@
+PASS 13 modules
+PASS Valid employee
+PASS Missing name
+PASS Invalid email
+PASS Invalid FK
+PASS Invalid date
+PASS Negative salary
+PASS Valid attendance
+PASS Absent hours rejected
+PASS Hours > 24 rejected
+PASS Leave date order
+PASS Fixed contract end required
+PASS Valid payroll
+PASS Excess deduction rejected
+PASS Invalid month
+PASS Seed admin hash
+PASS Seed HR hash
+PASS Employee read employees
+PASS Employee mutation/export denied employees
+PASS Employee ownership scope employees
+PASS Employee read contracts
+PASS Employee mutation/export denied contracts
+PASS Employee ownership scope contracts
+PASS Employee read attendance
+PASS Employee mutation/export denied attendance
+PASS Employee ownership scope attendance
+PASS Employee read leaves
+PASS Employee mutation/export denied leaves
+PASS Employee ownership scope leaves
+PASS Employee read payroll
+PASS Employee mutation/export denied payroll
+PASS Employee ownership scope payroll
+PASS Employee read shift_assignments
+PASS Employee mutation/export denied shift_assignments
+PASS Employee ownership scope shift_assignments
+PASS Employee read overtime
+PASS Employee mutation/export denied overtime
+PASS Employee ownership scope overtime
+PASS Employee read kpi
+PASS Employee mutation/export denied kpi
+PASS Employee ownership scope kpi
+PASS Employee read rewards
+PASS Employee mutation/export denied rewards
+PASS Employee ownership scope rewards
+PASS Employee no department/position list
+PASS Unlinked employee denied
+PASS Unknown role denied
+PASS Unauthenticated denied
+PASS admin full CRUD
+PASS hr full CRUD
+PASS Seed nv001 hash
+PASS Seed nv002 hash
+PASS Workflow only: attendance
+PASS Workflow only: leaves
+PASS Workflow only: payroll
+PASS Employee denied recruitment
+PASS Employee denied work_shifts
+PASS Valid shift
+PASS Overnight rejected
+PASS Invalid break rejected
+PASS KPI max 100
+PASS Payroll base
+PASS OT 150 percent
+PASS Net salary
+PASS Cap base at full month
+PASS Zero hours
+PASS Reject zero standard
+PASS Reject excess deduction
+PASS Reject invalid date
+PASS Month bounds
+PASS Shift hours
+PASS PDF header and EOF
+PASS PDF salary
+PASS No destructive migration SQL
+PASS 9 additive tables
+PASS Backup no users or audit
+76 passed, 0 failed
